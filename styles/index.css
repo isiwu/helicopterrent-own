@@ -1,0 +1,109 @@
+.content h1, .content h2, .content h3, .content h4 {
+  color: #2e3a54;
+}
+.content p, .content a {
+  color: #636974;
+}
+.widget1 {
+  display: flex;
+  background: #f0f0f0 url("../images/bg-adbox-bottom.png") no-repeat left bottom;
+  background-position: 0 392px;
+}
+.widget1 div img {
+  height: 100%;
+}
+.widget1 div:last-child {
+  padding: 0 20px;
+}
+.widget1 h1 {
+  font-size: 36px;
+  padding-top: 24px;
+  padding-bottom: 24px;
+}
+.widget1 h4 {
+  font-size: 16px;
+  text-transform: uppercase;
+  line-height: 24px;
+  padding-bottom: 14px;
+}
+.widget1 p, .widget2 p {
+  line-height: 24px;
+}
+.widget2 {
+  display: flex;
+  background: #fff;
+}
+.widget2 h2 {
+  margin: 12px 0px;
+  text-transform: uppercase;
+  font-size: 16px;
+}
+.widget2 .blog-container {
+  width: 32%;
+  padding: 0px 30px;
+  border-right: 1px solid #f2cc3d;
+}
+.blog-container .blog {
+  margin: 25px 0px;
+}
+.blog-container .blog:first-child {
+  margin-top: 0px;
+}
+.blog-container .blog .label {
+  display: flex;
+  font-size: 12px;
+  color: #636974;
+  margin-bottom: 4px;
+}
+.blog-container .blog .label > div:first-child {
+  padding-right: 8px;
+  border-right: 1.8px solid #636974;
+}
+.blog-container .blog .label > div:last-child {
+  padding-left: 8px;
+}
+.blog-container .blog .label a {
+  text-decoration: none;
+}
+.blog-container .blog .label a:hover {
+  text-decoration: underline;
+}
+.blog-container .blog p a {
+  text-decoration: none;
+}
+.blog-container .blog p a:hover {
+  text-decoration: underline;
+}
+.widget2 .service-container {
+  width: 70%;
+  padding: 0px 30px;
+  padding-bottom: 80px;
+}
+.widget2 .service-container p {
+  font-size: 15px;
+}
+.widget2 .service-container .service-list {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 30px;
+  padding: 20px 0px;
+}
+.service-container .service-list h4 {
+  margin-bottom: 5px;
+  text-transform: uppercase;
+  font-size: 16px;
+}
+.widget2 .service-container button {
+  padding: 0px 28px;
+  text-transform: uppercase;
+  color: #636974;
+  height: 38px;
+  border: none;
+  cursor: pointer;
+  background: url("../images/bg-buttons.png");
+  background-position: 0px -34px;
+}
+.widget2 .service-container button:hover {
+  background-position: 0px -80px;
+  color: #010000;
+}

@@ -1,0 +1,21 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+.days-one-regular {
+  font-family: "Days One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+body {
+  background: #84888f;
+}
+#body {
+  background: url("../images/bg-body.jpg");
+  padding-bottom: 30px;
+  /* margin: 0px; */
+}
+#middle-body {
+  width: 960px;
+  margin: 0 auto;
+}

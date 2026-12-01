@@ -1,0 +1,72 @@
+footer {
+  background: url("../images/bg-pattern-red.jpg");
+  padding: 26px 0px;
+  margin-top: 8px;
+}
+.footer-middle {
+  width: 960px;
+  margin: 0px auto;
+  display: flex;
+}
+.footer-middle div {
+  flex: 45%;
+}
+.footer-middle div h2 {
+  color: #fff;
+  margin: 0 0 18px;
+  font-weight: 800;
+  font-size: 18px;
+  text-transform: uppercase;
+}
+.footer-middle div label, .footer-middle div span {
+  color: #b3999c;
+}
+.footer-middle > div:last-child {
+  margin-left: 18px;
+}
+.footer-middle div span {
+  display: block;
+}
+.footer-middle > div:last-child div {
+  display: flex;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #8a0413;
+}
+.footer-middle > div:last-child  div.location {
+  padding-top: 0px;
+}
+form {
+  display: grid;
+  grid-template-columns: 100px auto;
+  gap: 20px;
+}
+form .left {
+  text-align: right;
+}
+form input[type=text], form textarea {
+  width: 100%;
+  padding: 8px 6px;
+}
+form textarea {
+  resize: none;
+}
+div span:first-child {
+  text-transform: capitalize;
+  width: 15%;
+}
+div span:last-child {
+  width: 80%;
+}
+div i.fa-brands {
+  display: inline-block;
+  padding-right: 80px;
+  font-size: 20px;
+  color: #b3999c;
+}
+div.copyright p {
+  text-align: center;
+  color: #b75661;
+  font-size: 12px;
+  padding-top: 20px;
+}
